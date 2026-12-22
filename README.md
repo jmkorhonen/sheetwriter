@@ -154,4 +154,4 @@ Edge and Chrome (Chromium 86+): full, including in-place saving and Recent files
 
 ## License
 
-MIT. See [LICENSE](LICENSE), which also lists the bundled libraries.
+MIT. See [LICENSE](LICENSE). Bundled third-party libraries and their licences are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
